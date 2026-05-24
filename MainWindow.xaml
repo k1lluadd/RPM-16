@@ -1,0 +1,19 @@
+﻿<Window x:Class="RPM_16.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Анимация в WPF.Гаврилов Артём.ИС24" Height="350" Width="450"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <TextBlock Text="Лабораторная работа №16" FontSize="18" FontWeight="Bold" 
+                   HorizontalAlignment="Center" Margin="0,0,0,15"/>
+        <TextBlock Text="Анимация в WPF" FontSize="14" 
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <Button Content="Задание 1: Список задач (с анимацией)" Click="BtnTask1_Click" 
+                Margin="0,5" Padding="10,5"/>
+        <Button Content="Задание 2: Убегающая кнопка" Click="BtnTask2_Click" 
+                Margin="0,5" Padding="10,5"/>
+        <Button Content="Задание 3: Пульсар" Click="BtnTask3_Click" 
+                Margin="0,5" Padding="10,5"/>
+    </StackPanel>
+</Window>
